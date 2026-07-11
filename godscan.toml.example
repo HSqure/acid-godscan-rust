@@ -1,0 +1,22 @@
+extensions = ["ts", "tsx", "js", "jsx", "mts", "cts"]
+excluded_dirs = ["node_modules", "dist", "build", ".git", ".next", "coverage", "out", ".turbo", ".cache", ".godscan", "storybook-static"]
+large_effect_lines = 40
+max_cochange_commit_files = 80
+
+# First match wins. Patterns support exact, prefix*, *suffix and *contains*.
+# may_import names refer to another architecture rule's name.
+
+[[architecture]]
+name = "shared"
+patterns = ["src/modules/shared/*", "src/shared/*"]
+may_import = ["shared"]
+
+[[architecture]]
+name = "feature"
+patterns = ["src/features/*", "src/modules/*"]
+may_import = ["shared", "feature"]
+
+[[architecture]]
+name = "page"
+patterns = ["*pages/*", "*Page.tsx"]
+may_import = ["shared", "feature", "page"]

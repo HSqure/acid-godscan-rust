@@ -1,0 +1,21 @@
+# Rust build artifacts
+/target
+
+# ACID GODSCAN local data
+.godscan/
+.cache/
+
+# LLVM profile output
+*.profraw
+*.profdata
+
+# Local environment / secrets
+.env
+.env.*
+!.env.example
+
+# Editor and OS files
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

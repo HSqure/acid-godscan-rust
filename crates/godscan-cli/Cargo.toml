@@ -1,0 +1,24 @@
+[package]
+name = "acid-godscan"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+keywords.workspace = true
+categories.workspace = true
+readme = "README.md"
+description = "Acid-neon Rust TUI and agent CLI for React/TypeScript architecture diagnostics"
+
+[[bin]]
+name = "godscan"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+crossterm.workspace = true
+godscan-core = { version = "0.2.2", path = "../godscan-core" }
+ratatui.workspace = true
+schemars.workspace = true
+serde.workspace = true
+serde_json.workspace = true
