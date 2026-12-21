@@ -206,3 +206,7 @@ cargo clippy --workspace --all-targets -- -D warnings
 ```
 
 See `docs/INSTALLATION.md`, `docs/RELEASING.md`, `docs/ARCHITECTURE.md`, `docs/AGENT_PROTOCOL.md` and `docs/METRICS.md`.
+
+## License
+
+[MITNC-1.0 (MIT + NO CLAUDE)](LICENSE)

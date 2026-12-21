@@ -511,4 +511,4 @@ cargo build --release
 
 ## 许可证
 
-请参阅 [`LICENSE`](LICENSE)。
+本项目采用 [MITNC-1.0（MIT + NO CLAUDE）](LICENSE)。
