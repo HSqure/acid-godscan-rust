@@ -1,5 +1,7 @@
 # ACID GODSCAN — Rust Edition
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 **English** | [简体中文](README.zh-CN.md)
 
 A pure-Rust repository diagnostic tool for React, TypeScript, TSX, JavaScript and JSX projects. It combines an acid-neon Ratatui terminal UI with an Oxc parser core, Rayon parallelism, Petgraph dependency analysis, Git hotspot analysis, deterministic headless commands, JSON Lines event streaming and a bundled Agent Skill.

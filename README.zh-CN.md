@@ -1,5 +1,7 @@
 # ACID GODSCAN — Rust 版
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 [English](README.md) | **简体中文**
 
 ACID GODSCAN 是一款面向 React、TypeScript、TypeScript JSX（TSX）、JavaScript 和 JavaScript XML（JSX）项目的纯 Rust 仓库诊断工具。
